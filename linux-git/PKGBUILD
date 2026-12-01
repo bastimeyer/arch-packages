@@ -2,10 +2,10 @@
 # Contributor: Sebastian Meyer <mail@bastimeyer.de>
 
 pkgbase=linux-git
-pkgver=7.3.6.r0.g1a0388846138
+pkgver=7.3.7.r0.gc75c928bb4af
 pkgrel=1
 pkgdesc='Linux'
-_srctag=v7.3.6
+_srctag=v7.3.7
 _srcname=linux
 _src="git://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
 url="https://www.kernel.org/"
@@ -60,7 +60,7 @@ b2sums=(
   3d9c883e25996e1d3c9f7e1bdc2d4387adccb558b4dc661abe98043476f53c99120fd830879f54d5614037f896b8a204fef8e54c59e32eed784e3a9292d586b3
 )
 b2sums_x86_64=(
-  9862de977018fa89882f29a794cf73acfe410d3f4ff9a0a2b9529847af48a1b847887c8c75cf14beffcc5a5199895aa17c4319c047b8129f16d3964474081943
+  717e22962ab421d31fed9e50f9c82e58dc749a76823fb540b8e4830b467aa8d38ace5121105d70d6c6ef317551bcf7b796cdc15e6c896df9d62225c320b77262
 )
 
 export KBUILD_BUILD_HOST=archlinux
