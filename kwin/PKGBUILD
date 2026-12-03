@@ -5,8 +5,8 @@
 
 pkgname=kwin
 #_revision='branch=Plasma/6.8'
-_revision='commit=220c5eb7a5a0aaa7992475c44a4961fa6f1aa9c2'
-pkgver=6.8.3.r60.g220c5eb
+_revision='commit=6b679339f425ec9fe74a936f73bcf4e9f8b367b7'
+pkgver=6.8.4.r6.g6b67933
 pkgrel=1
 pkgdesc='An easy to use, but flexible, Wayland compositor'
 arch=(x86_64)
