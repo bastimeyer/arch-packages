@@ -6,8 +6,8 @@
 
 pkgname=plasma-workspace
 #_revision='branch=Plasma/6.8'
-_revision='commit=3f6cb787367e693b0fc1de07131fe9fda54e81db'
-pkgver=6.8.3.r35.g3f6cb78
+_revision='commit=4522cbd6f80f135e3e872b2497f3ac8106046ad6'
+pkgver=6.8.4.r7.g4522cbd
 pkgrel=1
 pkgdesc='KDE Plasma Workspace'
 arch=(x86_64)
