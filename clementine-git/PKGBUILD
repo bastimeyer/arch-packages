@@ -11,7 +11,7 @@
 
 _srcname=clementine
 pkgname="${_srcname}-git"
-pkgver=1.4.6.r033.dev.gbb66d9c21.0.gbb66d9c21
+pkgver=1.4.8.r284.dev.g7bfc7d495.0.g7bfc7d495
 pkgrel=1
 pkgdesc='A modern music player and library organizer'
 url='https://www.clementine-player.org/'
