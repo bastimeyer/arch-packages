@@ -3,7 +3,7 @@
 
 pkgbase=linux-git
 pkgver=7.3.8.r0.g5c9866169944
-pkgrel=1
+pkgrel=2
 pkgdesc='Linux'
 _srctag=v7.3.8
 _srcname=linux
@@ -42,6 +42,8 @@ options=(
 source=(
   "${_srcname}::${_src}?signed#tag=${_srctag}"
   '0000-add-sysctl-to-allow-disabling-unprivileged-CLONE_NEWUSER.patch::https://github.com/archlinux/linux/commit/bcc3ec9aa40b84f8ca4c69efad08aa1f4e84919c.patch'
+  {0000,0001}-fix-limited-hdmi-color-space.patch
+  0000-drm-amd-display-RGBA8888-surface-pixel-format.patch
   # https://pixelcluster.dev/VRAM-Overcommit/
   #'vram-overcommit.patch::https://gitlab.freedesktop.org/pixelcluster/kernel/-/compare/00d0c60b6fdb44563aaa72a58d3e3e50509d68aa..2d900c1f9793fdb23bbbd6a42585b72c555266b7?from_project_id=26726&format=patch'
 )
@@ -56,6 +58,9 @@ validpgpkeys=(
 b2sums=(
   'SKIP'
   277d396eec28fe82079b55514aa9162b73ba4f8a2497b9968c972cd4ce28071fdae2e808392511616883468b3533c0f03452b3f8f7d01eee12a8facf68e5567a
+  882448fb8156d17f356975b4a90eb5bfc42e0ca0accfe816bf36c066e117cce55ab44750901612d6e1ac678f029765cd44baca4fb8917899d0b4f04a68f0cba7
+  3d9c883e25996e1d3c9f7e1bdc2d4387adccb558b4dc661abe98043476f53c99120fd830879f54d5614037f896b8a204fef8e54c59e32eed784e3a9292d586b3
+  db4d9535b43badee2c09049b6da8cdbd3b63d6b43af67b969e168e035e2935a65b09d3982b32d7bd04cee20bbc18bf0570b4f7edd55d87ab992f9324101c79ea
 )
 b2sums_x86_64=(
   119cee1019bc9cb1f16be0ad390abc147b9998c85027063b42e28a93cb4315faa0cbeffc4554bd9ce91ff6da076818053dbad48451f9f2c525906d6fc90d2d82
